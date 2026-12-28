@@ -71,6 +71,7 @@ Chaque `git push` met ensuite le site à jour. Le même dossier `dist` marche au
 
 ```
 public/projects/       captures des projets
+public/reports/        rapport de conception d'OliveConnect
 public/certificates/   originals (fichiers d'origine) et previews (aperçus)
 src/config.js          affichage des « À compléter »
 src/data/              tous les textes

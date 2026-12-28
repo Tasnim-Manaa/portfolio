@@ -22,6 +22,8 @@ export const original = (c) => (import.meta.env.MODE === 'apercu' ? null : `${ba
 
 export const projectShot = (p, s) => `${base}projects/${p.folder}/${s.file}.webp`;
 
+export const reportUrl = (f) => (import.meta.env.MODE === 'apercu' ? null : `${base}reports/${f}`);
+
 export const store = {
   get(k) { try { return localStorage.getItem(k); } catch { return null; } },
   set(k, v) { try { localStorage.setItem(k, v); } catch { /* stockage indisponible */ } },

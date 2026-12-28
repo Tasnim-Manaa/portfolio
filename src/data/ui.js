@@ -20,6 +20,7 @@ export const ui = {
   skills: { fr: 'Compétences techniques', en: 'Technical skills' },
   projects: { fr: 'Mes projets', en: 'My projects' },
   problem: { fr: 'Le problème', en: 'The problem' }, solution: { fr: 'La solution', en: 'The solution' }, role: { fr: 'Ma contribution', en: 'My contribution' }, tech: { fr: 'Technologies', en: 'Technologies' },
+  design: { fr: 'Conception', en: 'System design' }, report: { fr: 'Lire le rapport de conception (PDF)', en: 'Read the design report (PDF, in French)' },
   highlights: { fr: 'Points techniques', en: 'Technical highlights' },
   features: { fr: 'Fonctionnalités', en: 'Key features' }, team: { fr: 'Équipe', en: 'Team' }, learned: { fr: "Le défi, et ce que j'ai appris", en: 'Challenge and learning' }, proof: { fr: "Voir l'attestation de stage", en: 'View the internship certificate' },
   code: { fr: 'Code sur GitHub', en: 'Code on GitHub' }, demo: { fr: 'Voir la démo', en: 'Live demo' },

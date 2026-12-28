@@ -21,8 +21,18 @@ export const projects = [
     stats: [
       { n: '6', fr: 'espaces selon le rôle', en: 'role-based spaces' },
       { n: '11', fr: 'schémas XSD tirés du diagramme de classes', en: 'XSD schemas from the class diagram' },
-      { n: '480+', fr: 'tests automatisés', en: 'automated tests' },
+      { n: '506', fr: 'tests automatisés', en: 'automated tests' },
     ],
+    design: {
+      text: { fr: "Avant de coder, nous avons modélisé tout le système en UML avec Enterprise Architect, en suivant le Processus Unifié. Notre rapport de 88 pages va de l'étude de l'existant jusqu'aux tests, avec un chapitre entier sur le passage des classes UML aux schémas XML.", en: 'Before coding, we modeled the whole system in UML with Enterprise Architect, following the Unified Process. Our 88-page report goes from the study of the existing process to testing, with a full chapter on turning UML classes into XML schemas. The report and diagrams are in French.' },
+      diagrams: [
+        { file: 'uml/classes', fr: 'Diagramme de classes : vergers', en: 'Class diagram: orchards' },
+        { file: 'uml/sequence', fr: 'Diagramme de séquence : déclarer une récolte', en: 'Sequence diagram: declare a harvest' },
+        { file: 'uml/activite', fr: "Diagramme d'activité : planifier une tournée", en: 'Activity diagram: plan a collection round' },
+        { file: 'uml/deploiement', fr: 'Diagramme de déploiement', en: 'Deployment diagram' },
+      ],
+      report: 'oliveconnect-rapport-de-conception.pdf', // dans public/reports/
+    },
     team: 'Chaima Aguil, Tasnim Manaa, Ameni Rourou',
     problem: { fr: "Pendant la récolte, la coopérative doit coordonner les agriculteurs, les tournées de collecte, le matériel et un pressoir, souvent avec du papier et des appels téléphoniques.", en: 'During harvest season, a cooperative has to coordinate farmers, collection rounds, equipment and an olive mill, often with paper and phone calls.' },
     solution: { fr: "Un seul système partagé, où chacun a un espace adapté à son rôle : agriculteur, responsable de la coopérative, responsable logistique, chef d'équipe, responsable du pressoir et administrateur.", en: 'One shared system where each user has a space adapted to their role: farmer, cooperative manager, logistics manager, team leader, mill manager and administrator.' },

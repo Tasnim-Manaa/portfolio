@@ -1,5 +1,5 @@
 import { SHOW_PLACEHOLDERS } from '../config.js';
-import { personal, projectShot, useT } from '../lib.jsx';
+import { personal, projectShot, reportUrl, useT } from '../lib.jsx';
 import { projects } from '../data/projects.js';
 import { covers } from './Covers.jsx';
 import { Icon, Todo } from './Bits.jsx';
@@ -65,6 +65,12 @@ function Featured({ p, open }) {
           {p.team && <div><h4>{t('team')}</h4><p>{p.team}</p></div>}
         </div>
       </div>
+      {p.design && <section className="design">
+        <h4>{t('design')}</h4>
+        <p>{t(p.design.text)}</p>
+        <div className="uml">{p.design.diagrams.map((s) => <Shot key={s.file} p={p} s={s} open={open} />)}</div>
+        {reportUrl(p.design.report) && <a className="btn" href={reportUrl(p.design.report)} target="_blank" rel="noreferrer">{t('report')}<Icon n="out" /></a>}
+      </section>}
       {p.tech.length > 0 && <ul className="tags" aria-label={t('tech')}>{p.tech.map((x) => <li key={t(x)}>{t(x)}</li>)}</ul>}
       {(p.github || p.demo) && <div className="acts">
         {p.demo && <a className="btn" href={p.demo}>{t('demo')}<Icon n="out" /></a>}

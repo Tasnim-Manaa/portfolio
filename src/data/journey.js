@@ -36,10 +36,10 @@ export const experience = [
 export const award = {
   title: 'Best Counselor 2026',
   org: 'JCI Ksour Essef',
-  text: { fr: "Un trophée et une médaille m'ont été remis pour mon travail de Best Counselor 2026.", en: 'I received a trophy and a medal in recognition of my work as Best Counselor 2026.' },
+  text: { fr: "J'ai reçu le trophée du meilleur Counselor de l'année, ainsi qu'une médaille pour mon initiative et mon engagement.", en: 'I received the trophy for best Counselor of the year, along with a medal for my initiative and commitment.' },
   slots: [
-    { file: 'trophy-best-counselor-2026', fr: 'Photo du trophée', en: 'Trophy photo' },
-    { file: 'medal-best-counselor-2026', fr: 'Photo de la médaille', en: 'Medal photo' },
+    { file: 'trophy-best-counselor-2026', fr: 'Trophée Best Counselor 2026', en: 'Best Counselor 2026 trophy' },
+    { file: 'medal-best-counselor-2026', fr: 'Médaille JCI Ksour Essef 2026', en: 'JCI Ksour Essef 2026 medal' },
     { file: 'award-certificate-best-counselor-2026', fr: 'Certificat de distinction', en: 'Award certificate' },
   ],
 };
